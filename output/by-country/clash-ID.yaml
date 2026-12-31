@@ -16,10 +16,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
-  server: 87.229.48.17
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,8 +37,8 @@ proxies:
   sni: ja.freeguard.org
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 87.229.48.15
-  port: 11371
+  server: 87.229.48.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
