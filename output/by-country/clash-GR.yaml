@@ -5,6 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - xiaohe
+  server: 104.18.12.229
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: true
+  servername: azadnet-dbi.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: azadnet-dbi.pages.dev
+- name: 🇬🇷 希腊 (Greece) 02 - xiaohe
+  server: 217.12.194.217
+  port: 443
+  udp: true
+  type: vless
+  uuid: b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg
+    short-id: f4f407b71158930d
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇬🇷 希腊 (Greece) 03 - xiaohe
   server: 82.47.179.24
   port: 11371
   udp: true
@@ -15,7 +43,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇷 希腊 (Greece) 02 - xiaohe
+- name: 🇬🇷 希腊 (Greece) 04 - xiaohe
   server: 82.47.179.17
   port: 1270
   udp: true
@@ -33,6 +61,8 @@ proxy-groups:
   - AUTO
   - 🇬🇷 希腊 (Greece) 01 - xiaohe
   - 🇬🇷 希腊 (Greece) 02 - xiaohe
+  - 🇬🇷 希腊 (Greece) 03 - xiaohe
+  - 🇬🇷 希腊 (Greece) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +70,7 @@ proxy-groups:
   proxies:
   - 🇬🇷 希腊 (Greece) 01 - xiaohe
   - 🇬🇷 希腊 (Greece) 02 - xiaohe
+  - 🇬🇷 希腊 (Greece) 03 - xiaohe
+  - 🇬🇷 希腊 (Greece) 04 - xiaohe
 rules:
 - MATCH,PROXIES

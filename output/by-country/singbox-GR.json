@@ -4,8 +4,52 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇬🇷 希腊 (Greece) 01 - xiaohe",
+      "server": "104.18.12.229",
+      "server_port": 8443,
+      "uuid": "86c50e3a-5b87-49dd-bd20-03c7f2735e40",
+      "tls": {
+        "enabled": true,
+        "server_name": "azadnet-dbi.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed",
+        "headers": {
+          "Host": "azadnet-dbi.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇷 希腊 (Greece) 02 - xiaohe",
+      "server": "217.12.194.217",
+      "server_port": 443,
+      "uuid": "b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg",
+          "short_id": "f4f407b71158930d"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇷 希腊 (Greece) 03 - xiaohe",
       "server": "82.47.179.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -18,7 +62,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇬🇷 希腊 (Greece) 02 - xiaohe",
+      "tag": "🇬🇷 希腊 (Greece) 04 - xiaohe",
       "server": "82.47.179.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -35,7 +79,9 @@
       "outbounds": [
         "auto",
         "🇬🇷 希腊 (Greece) 01 - xiaohe",
-        "🇬🇷 希腊 (Greece) 02 - xiaohe"
+        "🇬🇷 希腊 (Greece) 02 - xiaohe",
+        "🇬🇷 希腊 (Greece) 03 - xiaohe",
+        "🇬🇷 希腊 (Greece) 04 - xiaohe"
       ]
     },
     {
@@ -43,7 +89,9 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇷 希腊 (Greece) 01 - xiaohe",
-        "🇬🇷 希腊 (Greece) 02 - xiaohe"
+        "🇬🇷 希腊 (Greece) 02 - xiaohe",
+        "🇬🇷 希腊 (Greece) 03 - xiaohe",
+        "🇬🇷 希腊 (Greece) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
